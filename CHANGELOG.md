@@ -2,6 +2,16 @@
 
 遵循语义化版本：修 bug → patch，新增能力 → minor，改变契约 → major。
 
+## v2.4.1 — 2026-12-06
+
+影响面：memo-canvas(SKILL.md, README.md, agents/openai.yaml, references/series-sync.md, references/satellites.md, scripts/check_updates.py, scripts/test_check_updates.py, version.json)
+
+### 变更
+
+- 统一 S0 系列同步入口到 `references/series-sync.md`；离线表格/图像处理不触发同步。
+- 新增只读更新检查 `scripts/check_updates.py` 与测试，候选不自动安装。
+- 维护收尾接入 `maimemo-publisher` 的本地 Beta 升版与三端同步路由。
+
 ## v2.4.0 — 2026-11-17
 
 影响面：memo-canvas(SKILL.md, README.md, CHANGELOG.md, version.json, agents/openai.yaml, references/annotation-options.md, references/cli-contract.md, references/toolchain.md, references/visual-defaults.md, scripts/mathplot.py, scripts/test_mathplot.py)
