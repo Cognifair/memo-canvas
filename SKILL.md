@@ -2,10 +2,10 @@
 name: memo-canvas
 description: 墨兰迪 Memo-Canvas（原 Memo-Table），制作表格图片与 LaTeX array 表格，按表达式生成静态函数图 SVG/PNG，并处理扫描图片公式、数学图、化学结构、流程图的原样保留、传统高清化和忠实重绘。用户提到墨兰迪、Memo-Canvas、Memo-Table、函数图、表格转图片或扫描图重绘时使用；不负责 Markji 账户、牌组、上传与 TXT 容器。
 metadata:
-  version: "2.4.2"
+  version: "2.4.6"
 ---
 
-# 墨兰迪 Memo-Canvas v2.4.2
+# 墨兰迪 Memo-Canvas v2.4.6
 
 **系列同步（S0）**：正式业务开场按 [系列同步](references/series-sync.md)；纯本地备料、校验、离线测试及已完成 S0 的同一任务不触发。
 
@@ -125,4 +125,4 @@ metadata:
 
 图片路线交付结果、可编辑源（重绘时）、原图对照与剩余疑点；检查目标尺寸下的字号、裁切、重叠和对比。LaTeX 表格路线只输出规定代码，不混入图片报告。不得把本地预览说成已在 Markji 客户端验收。
 
-选项选择不授权远程上传、公开发布、卡片写入或牌组操作。制卡属于 `memo-cardest`，TXT 容器属于 `memo-txt`；本技能仅交付本地 PNG/SVG/HTML 等绘图源或规定 LaTeX 代码。
+选项选择不授权远程上传、公开发布、卡片写入或牌组操作。制卡与 TXT 容器统一由 `memo-cardest` 处理；本技能仅交付本地 PNG/SVG/HTML 等绘图源或规定 LaTeX 代码。

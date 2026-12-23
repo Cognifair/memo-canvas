@@ -2,6 +2,31 @@
 
 遵循语义化版本：修 bug → patch，新增能力 → minor，改变契约 → major。
 
+## v2.4.6 — 2026-12-23
+
+影响面：memo-canvas(SKILL.md, README.md, agents/openai.yaml, references/series-sync.md, references/satellites.md, scripts/check_updates.py, scripts/test_check_updates.py, version.json)
+
+### 变更
+
+- 对齐 MC4 合并后的系列同步与更新检查：识别并入 MC4 的 TXT、停用独立 TXT 入口。
+- 更新清单/维护路由；不改变表格、函数图和图像处理业务契约。
+
+## v2.4.4-beta — 2026-12-23
+
+影响面：memo-canvas(scripts/check_updates.py, scripts/test_check_updates.py)
+
+### 变更
+
+- 系列同步和新技能发现均跳过已并入 MC4 的 Memo-TXT，旧清单也不会重新推荐安装。
+
+## v2.4.3-beta — 2026-12-23
+
+影响面：memo-canvas(README.md, SKILL.md, references/satellites.md)
+
+### 变更
+
+- 更新 Memo 系列职责表：TXT 容器与官网导入由 MC4 内置模块承接，Memo-TXT 不再列为独立支线。
+
 ## v2.4.2 — 2026-12-09
 
 影响面：memo-canvas(SKILL.md, README.md, agents/openai.yaml, references/series-sync.md, references/satellites.md, scripts/check_updates.py, scripts/test_check_updates.py, version.json)
