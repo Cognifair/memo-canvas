@@ -2,6 +2,15 @@
 
 遵循语义化版本：修 bug → patch，新增能力 → minor，改变契约 → major。
 
+## v2.4.7 — 2026-12-31
+
+影响面：memo-canvas(SKILL.md, README.md, agents/openai.yaml, references/satellites.md, version.json)
+
+### 变更
+
+- OCR 支链更名 memo-mineruocr → memo-ocr，系列引用同步。
+- 不改变表格、函数图和图像处理业务契约。
+
 ## v2.4.6 — 2026-12-23
 
 影响面：memo-canvas(SKILL.md, README.md, agents/openai.yaml, references/series-sync.md, references/satellites.md, scripts/check_updates.py, scripts/test_check_updates.py, version.json)
